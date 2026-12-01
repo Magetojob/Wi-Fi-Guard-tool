@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+baseline.json
+wifi_snapshot.pdf
+history/
